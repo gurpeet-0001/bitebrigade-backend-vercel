@@ -14,7 +14,7 @@ const app = express();
 dotenv.config();
 
 //middleware
-app.use(cors({origin: "http://localhost:5173"}));
+app.use(cors({origin: "https://bite-brigade-deploy.vercel.app"}));
 app.use(express.json());
 
 //links
